@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amidou Shopp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">Amidou Shopp</div>
+        <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#products">Produits</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#cart">Panier (<span id="cart-count">0</span>)</a></li>
+        </ul>
+    </nav>
+
+    <!-- ACCUEIL -->
+    <section id="home" class="home">
+        <div class="home-text">
+            <h1>Bienvenue chez Amidou Shopp</h1>
+            <p>Le meilleur pour les accessoires de téléphone et matériels électroniques, disponible à Dakar et partout au Sénégal.</p>
+        </div>
+        <div class="home-image">
+            <img src="images/shop_banner.jpeg" alt="Amidou Shopp Banner">
+        </div>
+    </section>
+
+    <!-- PRODUITS -->
+    <section id="products" class="products">
+
+        <div class="card">
+            <img src="images/Airpods.jpeg" alt="Écouteurs Bluetooth">
+            <h3>Écouteurs Bluetooth</h3>
+            <p class="price">8 000 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/Iphone.jpeg" alt="Coques iPhone">
+            <h3>Coques iPhone</h3>
+            <p class="price">5 000 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/Samsung.jpeg" alt="Coques Samsung">
+            <h3>Coques Samsung</h3>
+            <p class="price">5 000 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/Tecno.jpeg" alt="Coques Tecno">
+            <h3>Coques Tecno</h3>
+            <p class="price">3 000 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/Chargeur.jpeg" alt="Chargeur Rapide">
+            <h3>Chargeur Iphone Rapide</h3>
+            <p class="price">7 500 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/PowerBank.jpeg" alt="Power Bank">
+            <h3>Power Bank</h3>
+            <p class="price">17 500 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/PS4.jpeg" alt="Manette PS4">
+            <h3>Manette PS4</h3>
+            <p class="price">10 000 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/PS5.jpeg" alt="Manette PS5">
+            <h3>Manette PS5</h3>
+            <p class="price">20 000 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/Filaire.jpeg" alt="Manette avec fil">
+            <h3>Manette avec fil</h3>
+            <p class="price">3 000 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/TypeC.jpeg" alt="Chargeur Type C">
+            <h3>Chargeur Type C</h3>
+            <p class="price">3 000 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/Refroidisseur.jpeg" alt="Refroidisseur Téléphone">
+            <h3>Refroidisseur Téléphone</h3>
+            <p class="price">14 000 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/MiniImprimante.jpeg" alt="Mini-Imprimante">
+            <h3>Mini-Imprimante</h3>
+            <p class="price">22 500 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/Wifi.jpeg" alt="Répéteur WiFi">
+            <h3>Répéteur WiFi</h3>
+            <p class="price">18 500 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/Hub.jpeg" alt="Adaptateur Hub">
+            <h3>Adaptateur Hub</h3>
+            <p class="price">17 000 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/Micro.jpeg" alt="Micro Sans Fil">
+            <h3>Micro Sans Fil</h3>
+            <p class="price">37 000 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="images/Projecteur.jpeg" alt="Projecteur Light">
+            <h3>Projecteur Light</h3>
+            <p class="price">18 000 FCFA</p>
+            <button onclick="addToCart()">Ajouter au panier</button>
+        </div>
+
+    </section>
+
+    <!-- PANIER -->
+    <section id="cart" class="cart">
+        <h2>Mon Panier</h2>
+        <div id="cart-items"></div>
+        <p>Total : <span id="cart-total">0</span> FCFA</p>
+        <button onclick="checkout()">Payer</button>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2>Contactez-nous</h2>
+        <p>📞 WhatsApp : 77 768 96 99</p>
+        <p>🏠 Adresse : Polices Des Parcelles, Dakar, Sénégal</p>
+        <p>💳 Paiement sécurisé via Wave ou Orange Money</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Amidou Shopp - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
